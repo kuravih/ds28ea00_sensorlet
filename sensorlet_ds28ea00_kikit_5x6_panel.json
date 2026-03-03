@@ -1,0 +1,34 @@
+{
+    "layout": {
+        "hspace": "2mm",
+        "vspace": "0.75mm",
+        "rows": "5",
+        "cols": "6"
+    },
+    "tabs": {
+        "type": "full",
+        "patchcorners": "False"
+    },
+    "cuts": {
+        "type": "vcuts",
+        "clearance": "0.4mm",
+        "endprolongation": "0mm",
+        "textprolongation": "0mm",
+        "template": "",
+        "layer": "User.1"
+    },
+    "framing": {
+        "type": "frame",
+        "vspace": "0.75mm",
+        "width": "9mm"
+    },
+    "fiducials": {
+        "type": "4fid",
+        "hoffset": "4.5mm",
+        "voffset": "4.5mm",
+        "opening": "2mm"
+    },
+    "post": {
+        "millradius": "0.5mm"
+    }
+}
